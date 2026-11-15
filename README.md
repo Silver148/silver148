@@ -1,4 +1,4 @@
-## 👋 Hi, I'm Juan Yaguaro
+## 👋 Hi, I'm Juan Yaguaro(aka silverhacker)
 
 💻 I'm a young C/C++ developer from Venezuela
 
